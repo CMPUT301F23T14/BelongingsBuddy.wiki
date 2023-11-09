@@ -4,4 +4,4 @@ Welcome to the BelongingsBuddy wiki!
 
 [Resources](https://github.com/CMPUT301F23T14/BelongingsBuddy/wiki/Resources)
 
-[Meeting Minutes](https://github.com/CMPUT301F23T14/BelongingsBuddy/wiki/Resources)
+[Meeting Minutes](https://github.com/CMPUT301F23T14/BelongingsBuddy/wiki/Meeting-Minutes)
